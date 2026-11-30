@@ -6,15 +6,13 @@ O objetivo deste projeto é praticar os fundamentos da programação, desenvolve
 
 Os exercícios são organizados por pastas, de acordo com os assuntos praticados.
 
-Massa
-
-Conteúdo
+Conteúdo:
 
 Calculadoras
 
 Exercícios envolvidos cálculos, operadores aritméticos e entrada de dados.
 
-Se-Senão-Senão
+If - Elif - Else
 
 Estruturas condicionais, decisões e operações lógicas.
 
@@ -54,8 +52,8 @@ Construir um portfólio de projetos para futuras oportunidades de estágio na á
 
 📈 Evolução dos estudos
 
-Este repositório está em constante desenvolvimento. Os exercícios serão aprimorados e aprimorados conforme eu avanço nos estudos.
+Este repositório está em constante desenvolvimento. Os exercícios serão aprimorados e aprimorados conforme avanço nos estudos.
 
 Cada arquivo representa uma etapa do meu aprendizado e uma oportunidade de melhorar minhas habilidades de resolução de problemas.
 
-Desenvolvido por Vitor Marques 🎓 Estudante de Sistemas de Informação | 💻 Aprendendo Python e lógica de programação
+Desenvolvido por Vitor Marques 🎓 Estudante de Sistemas de Informação | 💻 Python e lógica de programação
