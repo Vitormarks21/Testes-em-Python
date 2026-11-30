@@ -36,6 +36,8 @@ Python — linguagem utilizada nos exercícios.
 
 Online IDE Pro — ambiente de desenvolvimento utilizado para escrever e executar os códigos.
 
+VS-Code - IDE utilizada para escrever e executar códigos na máquina principal.
+
 GitHub — plataforma utilizada para armazenar projetos, organizar arquivos e acompanhar minha evolução.
 
 🎯 Objetivos
