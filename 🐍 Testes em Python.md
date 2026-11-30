@@ -6,15 +6,13 @@ O objetivo deste projeto é praticar os fundamentos da programação, desenvolve
 
 Os exercícios estão organizados por pastas, de acordo com os assuntos praticados.
 
-Pasta
-
-Conteúdo
+Conteúdo:
 
 Calculadoras
 
 Exercícios envolvendo cálculos, operadores aritméticos e entrada de dados.
 
-Se-Senão-Senão
+If  - Elif - Else
 
 Estruturas condicionais, decisões e operadores lógicos.
 
