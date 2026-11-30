@@ -13,6 +13,6 @@ Nota = 7.6
 nome_completo = "Vitor Hugo Marques"
 
 #Booleanos (True ou False)
-#Quando for usar "True" ou "False", precisa ser com a 1º letra maiúscula
+#Quando for usar "True" ou "False", precisa ser com a 1ª letra maiúscula
 pode_entrar = True
 não_entrar = False
